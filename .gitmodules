@@ -1,0 +1,6 @@
+[submodule "industry-client-web"]
+	path = industry-client-web
+	url = https://github.com/SDarknightt/industry-client-web.git
+[submodule "industry-api"]
+	path = industry-api
+	url = https://github.com/SDarknightt/industry-api.git
