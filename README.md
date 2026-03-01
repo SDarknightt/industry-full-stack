@@ -32,9 +32,15 @@ Sistema completo para gerenciamento de produção industrial, composto por uma A
 
 ### 1. Clone o projeto
 
+Este repositório contém submodules. Para clonar corretamente:
+
 ```bash
-git clone <repositorio-url>
+# Clone com submodules simultaneamente (recomendado)
+git clone --recurse-submodules <repositorio-url>
 cd industry-full-stack
+
+# OU se já clonou sem submodules, inicialize-os manualmente:
+git submodule update --init --recursive
 ```
 
 ### 2. Inicie os containers
